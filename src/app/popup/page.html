@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title></title>
+    <link rel="icon" href="assets/icons/icon-32.png" />
+    <link rel="stylesheet" href="popup.css" />
+    <script type="module" src="popup.js"></script>
+  </head>
+  <body class="popup">
+    <main>
+      <header>
+        <img src="assets/icons/icon-48.png" alt="" width="42" height="42" />
+        <div>
+          <p class="eyebrow" data-i18n="kicker"></p>
+          <h1 data-i18n="popupTitle"></h1>
+        </div>
+        <input type="checkbox" role="switch" data-pref="enabled" data-label="enabled" disabled />
+      </header>
+      <div class="stack">
+        <section id="controls" class="panel">
+          <label class="setting">
+            <span><span data-i18n="stop"></span><small data-i18n="stopHelp"></small></span>
+            <input type="checkbox" role="switch" data-pref="stop" disabled />
+          </label>
+          <label class="setting">
+            <span><span data-i18n="dock"></span><small data-i18n="dockHelp"></small></span>
+            <input type="checkbox" role="switch" data-pref="dock" disabled />
+          </label>
+          <label class="setting">
+            <span><span data-i18n="timestamp"></span><small data-i18n="timestampHelp"></small></span>
+            <input type="checkbox" role="switch" data-pref="timestamp" disabled />
+          </label>
+          <label class="setting">
+            <span><span data-i18n="keys"></span><small data-i18n="keysHelp"></small></span>
+            <input type="checkbox" role="switch" data-pref="keys" disabled />
+          </label>
+        </section>
+        <div id="shortcuts" class="hint stack tight">
+          <div class="row">
+            <span data-i18n="seekHint"></span><span><kbd>←</kbd> <kbd>→</kbd></span>
+          </div>
+          <div class="row"><span data-i18n="pauseHint"></span><kbd data-i18n="space"></kbd></div>
+        </div>
+      </div>
+      <footer class="row">
+        <small id="status" role="status" data-i18n="localOnly"></small>
+        <button id="reset" class="flat" data-i18n="reset"></button>
+      </footer>
+    </main>
+  </body>
+</html>

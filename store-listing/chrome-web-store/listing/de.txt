@@ -1,0 +1,15 @@
+Wenn dir jemand einen Short schickt, kannst du fünf Sekunden zurückspringen und den Clip am Ende anhalten lassen.
+
+Das Bedienfeld neben dem Shorts-Player auf dem Desktop bietet eine Zeitleiste, Wiedergabe, Pause, Neustart und Geschwindigkeiten von 0,25× bis 2×. Auf schmalen Bildschirmen ist es anfangs minimiert. Ein Link mit einer gültigen Zeitmarke wie ?t=21 kann direkt an dieser Stelle starten.
+
+• Pfeil links und rechts springen fünf Sekunden.
+• Die Leertaste startet oder pausiert das Video.
+• Mit „Am Ende anhalten“ wartet der Clip auf deinen Neustart.
+• Bedienfeld, Tastenkürzel, Zeitmarken und Verhalten am Ende lassen sich einzeln abschalten.
+
+Die Erweiterung arbeitet direkt auf www.youtube.com/shorts/. Sie wandelt Shorts nicht in normale Videos um und verändert den Feed nicht. YouTube steuert den Player und kann ihn ändern. Werbung, versteckte Vorschauen, eingebettete Videos und normale Wiedergabeseiten sind vom vorgesehenen Einsatz ausgenommen.
+
+Die Schalter werden lokal gespeichert. Keine Analyse, kein Tracking und kein eigenes Konto. Unabhängiges Projekt ohne Verbindung zu YouTube oder Google.
+
+Quelloffen unter der GPL-3.0-Lizenz:
+https://github.com/molodchyk/PlayOneShort

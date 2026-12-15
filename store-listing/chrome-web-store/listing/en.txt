@@ -1,0 +1,15 @@
+When a friend sends you a Short, go back five seconds to catch a detail and pause at the end of that clip.
+
+Use the small control panel beside the desktop Shorts player to seek, play, pause, replay or change the speed from 0.25× to 2×. On narrow screens the panel starts minimized. A link with a time such as ?t=21 can start at that moment when it’s inside the clip.
+
+• Left and Right move five seconds.
+• Space plays or pauses.
+• A finished Short waits for replay when Stop at the end is on.
+• Switch off the panel, shortcuts, timestamp handling or end behavior independently.
+
+The extension works in place on www.youtube.com/shorts/ links. It does not convert Shorts to regular videos or change your feed. YouTube controls playback and can change its player. Ad playback, hidden previews, embedded videos and the regular watch page are outside the intended scope.
+
+The extension stores its switches locally. It has no tracking, analytics or account. It is an independent project with no affiliation to YouTube or Google.
+
+Open source under the GPL-3.0 license:
+https://github.com/molodchyk/PlayOneShort

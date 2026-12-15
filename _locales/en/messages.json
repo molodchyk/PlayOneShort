@@ -1,0 +1,115 @@
+{
+  "appName": {
+    "message": "Play One Short for YouTube"
+  },
+  "shortName": {
+    "message": "One Short"
+  },
+  "appDescription": {
+    "message": "Rewind, change speed and pause at the end of a YouTube Short. Open shared clips at their timestamp without redirecting."
+  },
+  "saved": {
+    "message": "Saved on this device"
+  },
+  "storageError": {
+    "message": "Couldn’t save or load settings. Check the extension and try again."
+  },
+  "localOnly": {
+    "message": "Stored on this device"
+  },
+  "reset": {
+    "message": "Reset settings"
+  },
+  "kicker": {
+    "message": "YouTube Shorts"
+  },
+  "popupTitle": {
+    "message": "Play One Short"
+  },
+  "enabled": {
+    "message": "Playback controls"
+  },
+  "stop": {
+    "message": "Stop at the end"
+  },
+  "stopHelp": {
+    "message": "Stay on the clip until you replay or scroll."
+  },
+  "dock": {
+    "message": "Show player controls"
+  },
+  "dockHelp": {
+    "message": "Seek, replay and change speed."
+  },
+  "keys": {
+    "message": "Keyboard shortcuts"
+  },
+  "keysHelp": {
+    "message": "Shortcuts pause while you type."
+  },
+  "seekHint": {
+    "message": "Skip 5 seconds"
+  },
+  "pauseHint": {
+    "message": "Play or pause"
+  },
+  "space": {
+    "message": "Space"
+  },
+  "timestamp": {
+    "message": "Start at shared time"
+  },
+  "timestampHelp": {
+    "message": "Use the timestamp in a shared Shorts link."
+  },
+  "back": {
+    "message": "Back 5 seconds"
+  },
+  "forward": {
+    "message": "Forward 5 seconds"
+  },
+  "play": {
+    "message": "Play"
+  },
+  "pause": {
+    "message": "Pause"
+  },
+  "replay": {
+    "message": "Replay"
+  },
+  "speed": {
+    "message": "Playback speed"
+  },
+  "seek": {
+    "message": "Seek in this Short"
+  },
+  "expand": {
+    "message": "Show controls"
+  },
+  "fold": {
+    "message": "Minimize controls"
+  },
+  "endLabel": {
+    "message": "End of clip"
+  },
+  "dockTitle": {
+    "message": "One Short"
+  },
+  "timeLabel": {
+    "message": "$VALUE1$ of $VALUE2$",
+    "placeholders": {
+      "value1": {
+        "content": "$1"
+      },
+      "value2": {
+        "content": "$2"
+      }
+    }
+  },
+  "playError": {
+    "message": "Tap the video to play."
+  },
+  "loopConflict": {
+    "message": "YouTube restored looping. Try refreshing."
+  }
+}

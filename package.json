@@ -1,0 +1,21 @@
+{
+  "name": "play-one-short",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "description": "Rewind, change speed and pause at the end of a YouTube Short. Open shared clips at their timestamp without redirecting.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check:store": "node scripts/check-store.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test --test-concurrency=2 \"test/*.test.js\"",
+    "check": "npm test && npm run build && node scripts/verify.mjs",
+    "package": "npm run check && node scripts/zip.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1"
+  }
+}

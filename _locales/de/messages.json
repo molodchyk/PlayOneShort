@@ -1,0 +1,115 @@
+{
+  "appName": {
+    "message": "Ein Short für YouTube"
+  },
+  "shortName": {
+    "message": "Ein Short"
+  },
+  "appDescription": {
+    "message": "Spule zurück, ändere das Tempo und halte am Ende eines Shorts an. Starte geteilte Clips direkt an der verlinkten Stelle."
+  },
+  "saved": {
+    "message": "Auf diesem Gerät gespeichert"
+  },
+  "storageError": {
+    "message": "Einstellungen konnten nicht gespeichert oder geladen werden. Prüfe die Erweiterung und versuch es erneut."
+  },
+  "localOnly": {
+    "message": "Auf diesem Gerät gespeichert"
+  },
+  "reset": {
+    "message": "Zurücksetzen"
+  },
+  "kicker": {
+    "message": "YouTube Shorts"
+  },
+  "popupTitle": {
+    "message": "Ein Short"
+  },
+  "enabled": {
+    "message": "Wiedergabesteuerung"
+  },
+  "stop": {
+    "message": "Am Ende anhalten"
+  },
+  "stopHelp": {
+    "message": "Kein automatisches Wiederholen."
+  },
+  "dock": {
+    "message": "Bedienfeld anzeigen"
+  },
+  "dockHelp": {
+    "message": "Spulen, wiederholen, Tempo ändern."
+  },
+  "keys": {
+    "message": "Tastenkürzel"
+  },
+  "keysHelp": {
+    "message": "Beim Tippen sind die Tasten inaktiv."
+  },
+  "seekHint": {
+    "message": "5 Sekunden springen"
+  },
+  "pauseHint": {
+    "message": "Start oder Pause"
+  },
+  "space": {
+    "message": "Leertaste"
+  },
+  "timestamp": {
+    "message": "Zeitmarken beachten"
+  },
+  "timestampHelp": {
+    "message": "An der verlinkten Stelle starten."
+  },
+  "back": {
+    "message": "5 Sekunden zurück"
+  },
+  "forward": {
+    "message": "5 Sekunden vor"
+  },
+  "play": {
+    "message": "Abspielen"
+  },
+  "pause": {
+    "message": "Pause"
+  },
+  "replay": {
+    "message": "Neustart"
+  },
+  "speed": {
+    "message": "Geschwindigkeit"
+  },
+  "seek": {
+    "message": "Im Short spulen"
+  },
+  "expand": {
+    "message": "Bedienfeld einblenden"
+  },
+  "fold": {
+    "message": "Bedienfeld minimieren"
+  },
+  "endLabel": {
+    "message": "Clip zu Ende"
+  },
+  "dockTitle": {
+    "message": "Ein Short"
+  },
+  "timeLabel": {
+    "message": "$VALUE1$ von $VALUE2$",
+    "placeholders": {
+      "value1": {
+        "content": "$1"
+      },
+      "value2": {
+        "content": "$2"
+      }
+    }
+  },
+  "playError": {
+    "message": "Zum Starten auf das Video klicken."
+  },
+  "loopConflict": {
+    "message": "YouTube hat die Schleife aktiviert. Lade die Seite neu."
+  }
+}
