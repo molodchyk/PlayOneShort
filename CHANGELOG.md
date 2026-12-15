@@ -1,5 +1,9 @@
 # Release notes
 
+## 1.0.1 · 15 December 2026
+
+Keep Replay visible when YouTube moves the finished video off screen but leaves the player in place.
+
 ## 1.0.0 · 15 December 2026
 
 Watch a single Short at your own pace. Scrub or skip five seconds, change speed and replay when you choose. This runs alongside the desktop player without opening a different URL. English and German UI.

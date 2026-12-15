@@ -1,6 +1,6 @@
 # Play One Short for YouTube privacy policy
 
-Effective 15 December 2026 · Version 1.0.0
+Effective 15 December 2026 · Version 1.0.1
 
 Play One Short adds playback controls to desktop YouTube Shorts and can stop a clip at its end.
 

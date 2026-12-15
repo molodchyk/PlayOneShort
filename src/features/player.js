@@ -1,6 +1,10 @@
 const player = '#shorts-player, ytd-reel-video-renderer, yt-shorts-video-renderer';
 const candidates = '#shorts-player video, ytd-reel-video-renderer video, yt-shorts-video-renderer video';
 
+// At the end YouTube can move the video above the viewport while its player stays on screen.
+export function playerFrame(video) {
+  return video.closest('#shorts-player.ended-mode') || video;
+}
 export function available(video) {
   if (
     !video?.isConnected ||
@@ -8,7 +12,8 @@ export function available(video) {
     video.closest('.ad-showing,.ad-interrupting,[is-ad],[hidden],[aria-hidden=true]')
   )
     return false;
-  const r = video.getBoundingClientRect();
+  const frame = playerFrame(video);
+  const r = frame.getBoundingClientRect();
   const h = Math.min(r.bottom, innerHeight) - Math.max(r.top, 0);
   const w = Math.min(r.right, innerWidth) - Math.max(r.left, 0);
   return (
@@ -16,7 +21,7 @@ export function available(video) {
     w > Math.min(r.width, innerWidth) * 0.52 &&
     r.width >= 120 &&
     r.height >= 100 &&
-    video.checkVisibility({ checkVisibilityCSS: true, checkOpacity: true })
+    frame.checkVisibility({ checkVisibilityCSS: true, checkOpacity: true })
   );
 }
 export function activeVideo() {

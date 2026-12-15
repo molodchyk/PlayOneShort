@@ -1,6 +1,6 @@
 # Play One Short for YouTube · reviewer notes
 
-Version 1.0.0 · Chrome 120 or later · English and German
+Version 1.0.1 · Chrome 120 or later · English and German
 
 Give the viewer control over playback of a single desktop YouTube Short, including seeking and pausing at its end. No extension account, payment or separate service is needed. Incognito mode is disabled.
 

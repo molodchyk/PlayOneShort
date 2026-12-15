@@ -1,6 +1,7 @@
 import { t } from '../platform/i18n.js';
 import { clock } from './clip.js';
 import { style } from './dock-style.js';
+import { playerFrame } from './player.js';
 
 export function makeDock(video, command) {
   const host = document.createElement('div');
@@ -64,7 +65,7 @@ export function makeDock(video, command) {
   for (const event of ['pointerdown', 'click', 'keydown', 'keyup', 'wheel'])
     root.addEventListener(event, (e) => e.stopPropagation());
   function place() {
-    const r = video.getBoundingClientRect();
+    const r = playerFrame(video).getBoundingClientRect();
     const narrow = r.left < 320;
     const compact = folded ?? narrow;
     expand.hidden = !compact;
