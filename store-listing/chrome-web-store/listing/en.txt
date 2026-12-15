@@ -11,5 +11,7 @@ The extension works in place on www.youtube.com/shorts/ links. It does not conve
 
 The extension stores its switches locally. It has no tracking, analytics or account. It is an independent project with no affiliation to YouTube or Google.
 
+When you uninstall, Chrome opens an optional feedback form on molodchyk.com. You can close it without answering.
+
 Open source under the GPL-3.0 license:
 https://github.com/molodchyk/PlayOneShort

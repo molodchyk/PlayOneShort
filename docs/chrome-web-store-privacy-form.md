@@ -54,6 +54,10 @@ certification.no_creditworthiness:
 yes
 ```
 
+## Optional uninstall survey
+
+Chrome opens the feedback page on molodchyk.com after removal. Its URL fragment contains only the product, browser family, extension version and Chrome UI language. The separate web form sends these fields and the answers to Formspree only on submission. A reply email is optional. See the [privacy policy](../PRIVACY.md#optional-feedback-after-removal).
+
 ## Scope of local data handling
 
-On a Shorts page the extension reads the current URL, clip and timestamp, player elements, playback events, time, duration and speed. It checks which control has focus to handle unmodified Space and arrow shortcuts. It does not log keystrokes or keep a record of videos, URLs, searches, comments or playback. The extension makes no network requests of its own. Normal playback and navigation still use YouTube.
+On a Shorts page the extension reads the current URL, clip and timestamp, player elements, playback events, time, duration and speed. It checks which control has focus to handle unmodified Space and arrow shortcuts. It does not log keystrokes or keep a record of videos, URLs, searches, comments or playback. Playback controls process clip information locally. Normal playback and navigation still use YouTube.

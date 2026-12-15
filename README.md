@@ -28,7 +28,7 @@ Open `chrome://extensions`, turn on Developer mode, choose **Load unpacked** and
 ## Checks and source layout
 
 - `npm test` exercises the feature logic with the Node test runner.
-- `npm run check` also builds and checks manifest access, scripts, icons and localization.
+- `npm run check` also builds and checks manifest access, scripts, icons, localization and uninstall URL registration in the bundled worker.
 - `npm run package` runs the checks and creates a ZIP of the reviewed runtime files.
 - `npm run check:store` checks the store copy, links, screenshots and promotional image dimensions.
 - `src/app` contains entry points, `src/features` contains behavior, `src/platform` contains Chrome integration and `src/ui` contains common page controls.
@@ -36,7 +36,9 @@ Open `chrome://extensions`, turn on Developer mode, choose **Load unpacked** and
 
 ## Privacy
 
-The storage permission saves five on/off preferences in chrome.storage.local within the current Chrome profile. The current clip state exists only in memory. The extension makes no network requests of its own. Normal playback and navigation still use YouTube. See the [privacy policy](PRIVACY.md).
+The storage permission saves five on/off preferences in chrome.storage.local within the current Chrome profile. The current clip state exists only in memory. Playback controls process clip information locally. Normal playback and navigation still use YouTube. See the [privacy policy](PRIVACY.md).
+
+When you uninstall, Chrome opens an optional feedback form on molodchyk.com. You can close it without answering. Only submitted answers go to the developer via Formspree.
 
 ## License
 

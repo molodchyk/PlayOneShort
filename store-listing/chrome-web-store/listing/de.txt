@@ -11,5 +11,7 @@ Die Erweiterung arbeitet direkt auf www.youtube.com/shorts/. Sie wandelt Shorts 
 
 Die Schalter werden lokal gespeichert. Keine Analyse, kein Tracking und kein eigenes Konto. Unabhängiges Projekt ohne Verbindung zu YouTube oder Google.
 
+Nach der Deinstallation öffnet Chrome ein freiwilliges Feedbackformular auf molodchyk.com. Du kannst es einfach schließen.
+
 Quelloffen unter der GPL-3.0-Lizenz:
 https://github.com/molodchyk/PlayOneShort

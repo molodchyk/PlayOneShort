@@ -1,5 +1,9 @@
 # Release notes
 
+## 1.0.2 · 15 December 2026
+
+When you remove the extension, Chrome opens an optional feedback page. You can close it without answering. No new permissions are required.
+
 ## 1.0.1 · 15 December 2026
 
 Keep Replay visible when YouTube moves the finished video off screen but leaves the player in place.

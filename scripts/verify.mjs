@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
+import { verifyUninstall } from './verify-uninstall.mjs';
 process.chdir(fileURLToPath(new URL('../build/chrome/', import.meta.url)));
 const json = async (path) => JSON.parse(await readFile(path, 'utf8'));
 const manifest = await json('manifest.json');
@@ -62,5 +63,8 @@ for (const name of [...pages, ...(manifest.background ? ['worker'] : []), ...(sc
   for (const match of js.matchAll(/\bt\("(\w+)"/g)) assert(messages[match[1]], match[1]);
 }
 assert.match(await readFile('LICENSE', 'utf8'), /GNU GENERAL PUBLIC LICENSE/);
-assert.match(await readFile('PRIVACY.md', 'utf8'), /Limited Use/);
-console.log('Verified permissions, package, icons and locales.');
+const privacy = await readFile('PRIVACY.md', 'utf8');
+assert.match(privacy, /Limited Use/);
+assert.match(privacy, /Formspree/);
+await verifyUninstall(manifest);
+console.log('Verified permissions, package, icons, locales and uninstall feedback.');
